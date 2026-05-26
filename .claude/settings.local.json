@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/dry-run-scheduler.js)",
+      "Bash(npm install *)"
+    ]
+  }
+}
